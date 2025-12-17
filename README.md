@@ -1,1 +1,2 @@
-# preguntas_curso_2026_01
+# minientrevistas
+Desarrollado por José Carlos Machicao, en GestioDinámica
